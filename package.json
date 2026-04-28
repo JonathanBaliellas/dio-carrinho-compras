@@ -1,0 +1,14 @@
+{
+  "name": "dio-carrinho-compras",
+  "version": "1.0.0",
+  "description": "Carrinho de Compras com Node.js",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["carrinho", "compras", "node.js"],
+  "author": "Jonathan Baliellas",
+  "license": "ISC"
+}
+ 
